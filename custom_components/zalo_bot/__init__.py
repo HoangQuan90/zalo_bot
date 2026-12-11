@@ -136,7 +136,7 @@ def get_device_info():
     return DeviceInfo(
         identifiers={(DOMAIN, "zalo_bot")},
         name="Zalo Bot",
-        manufacturer="Smarthome Black",
+        manufacturer="HoangQuan90",
         model="Zalo Bot",
         sw_version=_phien_ban(),
     )
@@ -1125,11 +1125,11 @@ async def async_setup_entry(hass, entry):
     device_info = get_device_info()
     device_registry.async_get_or_create(
         config_entry_id=entry.entry_id,
-        identifiers=device_info["identifiers"],
-        manufacturer=device_info["manufacturer"],
-        name=device_info["name"],
-        model=device_info["model"],
-        sw_version=device_info["sw_version"]
+        identifiers=device_info.identifiers,
+        manufacturer=device_info.manufacturer,
+        name=device_info.name,
+        model=device_info.model,
+        sw_version=device_info.sw_version,
     )
 
     return True

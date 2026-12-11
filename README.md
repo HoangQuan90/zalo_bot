@@ -17,7 +17,9 @@ báo, gọi service và xây automation qua Zalo cá nhân.
 
 ## Phiên bản và cập nhật
 
-- Custom integration hiện tại: **2026.9.25.2**.
+- Bản HoangQuan90 fix: **2026.12.11.0** — sửa truy cập `DeviceInfo` theo dataclass API của Home Assistant; chuẩn hóa liên kết HACS và ảnh về repository HoangQuan90.
+
+- Custom integration hiện tại: **2026.12.11.0**.
 - Add-on/gateway tương thích: **2026.8.23.3** hoặc mới hơn; muốn `send_voice`
   ra **bong bóng tin thoại** thì cần **2026.9.25.0** trở lên.
 
@@ -35,7 +37,7 @@ trong **Settings → Add-ons → Zalo Bot** và khởi động lại add-on; gi�
 
 ### 1. Cài đặt qua HACS(Khuyến nghị)
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=TriTue2011&repository=zalo_bot)
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=HoangQuan90&repository=zalo_bot)
 
 - Tải về sau đó khởi động lại Home Assistant
 
@@ -72,13 +74,13 @@ khoá IP 15 phút.
 - Quét QR và xác nhận tài khoản Zalo trong giao diện gateway trước khi thêm
   integration.
 
-<img title="Zalo Bot" src="https://raw.githubusercontent.com/TriTue2011/zalo_bot/refs/heads/main/img/3.png" width="100%"></img>
+<img title="Zalo Bot" src="https://raw.githubusercontent.com/HoangQuan90/zalo_bot/refs/heads/main/img/3.png" width="100%"></img>
 
-<img title="Zalo Bot" src="https://raw.githubusercontent.com/TriTue2011/zalo_bot/refs/heads/main/img/4.png" width="100%"></img>
+<img title="Zalo Bot" src="https://raw.githubusercontent.com/HoangQuan90/zalo_bot/refs/heads/main/img/4.png" width="100%"></img>
 
  - Nếu kết nối thành công và đăng nhập zalo bot thành công thì sẽ có cảm biến báo đã kết nối, các cảm biến sẽ cập nhập 1 phút 1 lần để cho biết trạng thái đăng nhập Zalo bot, có thể tạo tự động hóa để thông báo nếu như zalo bot bị đăng xuất hoặc cần đăng nhập lại, 
 
-<img title="Zalo Bot" src="https://raw.githubusercontent.com/TriTue2011/zalo_bot/refs/heads/main/img/8.png" width="100%"></img>
+<img title="Zalo Bot" src="https://raw.githubusercontent.com/HoangQuan90/zalo_bot/refs/heads/main/img/8.png" width="100%"></img>
 
 ### 4. Hướng Dẫn Sử Dụng
 - Tích hợp có 96 dịch vụ; hay dùng nhất là `zalo_bot.send_message`, `send_image`,
@@ -90,7 +92,7 @@ khoá IP 15 phút.
 - Nếu gửi cho tài khoản cá nhân, đặt `type: "0"` (hoặc `"user"`); gửi vào nhóm
   đặt `type: "1"` (hoặc `"group"`).
 
-<img title="Zalo Bot" src="https://raw.githubusercontent.com/TriTue2011/zalo_bot/refs/heads/main/img/5.png" width="100%"></img>
+<img title="Zalo Bot" src="https://raw.githubusercontent.com/HoangQuan90/zalo_bot/refs/heads/main/img/5.png" width="100%"></img>
 
 ### 5. Hướng Dẫn Tạo Hội Thoại Và Tự Động Hóa
 
