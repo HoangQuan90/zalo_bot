@@ -17,9 +17,11 @@ báo, gọi service và xây automation qua Zalo cá nhân.
 
 ## Phiên bản và cập nhật
 
-- Bản HoangQuan90 fix: **2026.12.11.0** — sửa truy cập `DeviceInfo` theo dataclass API của Home Assistant; chuẩn hóa liên kết HACS và ảnh về repository HoangQuan90.
+- Bản HoangQuan90: **2026.12.16.0** — sửa truy cập `DeviceInfo` theo dataclass API của Home Assistant; chuẩn hóa liên kết HACS và ảnh về repository HoangQuan90.
 
-- Custom integration hiện tại: **2026.12.11.0**.
+- Custom integration hiện tại: **2026.12.16.0**.
+
+- Mức Home Assistant Core tối thiểu khai báo cho bản này: **2026.11.0**. HAOS là hệ điều hành; khả năng tương thích tích hợp được quyết định chủ yếu bởi Home Assistant Core.
 - Add-on/gateway tương thích: **2026.8.23.3** hoặc mới hơn; muốn `send_voice`
   ra **bong bóng tin thoại** thì cần **2026.9.25.0** trở lên.
 
