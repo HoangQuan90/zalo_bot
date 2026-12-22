@@ -24,12 +24,12 @@ class ZaloBotLoginQRButton(ButtonEntity):
     _attr_name = "Login QR"
     _attr_icon = "mdi:qrcode"
     _attr_unique_id = "login_qr_button"
-    _attr_device_info = get_device_info()
 
     def __init__(self, hass: HomeAssistant, config_entry: ConfigEntry) -> None:
         super().__init__()
         self.hass = hass
         self.config_entry = config_entry
+        self._attr_device_info = get_device_info()
 
     async def async_press(self) -> None:
         """Khi nhấn nút sẽ gọi service lấy mã QR đăng nhập."""
